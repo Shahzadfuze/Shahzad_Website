@@ -3,61 +3,55 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shahzadfuze.dev</title>
+  <title>Shahzad Khan</title>
   <link rel="stylesheet" href="./style.css">
-  <script src="./script.js" async defer></script>
+  <script src="./script.js" defer></script>
 </head>
 <body>
-  <nav class="sticky-nav">
-  <ul>
-    <li><a href="index.html">whoami</a></li>
-    <li><a href="index.html#resume">Resume</a></li>
-    <li><a href="projects.html">Projects</a></li>
-    <li><a href="index.html#IEEE">IEEE</a></li>
-
-  </ul>
-</nav>
-  <header>
-      <h1>Shahzad Khan</h1>
-    <img src="./images/cover_page.JPG" alt="ME!!!!"> 
-  <p><span id="typing-text"></span><span class="cursor">█</span></p>
-  <script src="script.js" defer></script>
+  <header class="top-bar">
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#whoami">whoami</a>
+      <a href="#resume">Resume</a>
+      <a href="#photography">Photography</a>
+      <a href="#projects">Projects</a>
+    </nav>
   </header>
 
+  <main class="shell" id="home">
+    <section class="intro">
+      <p class="eyebrow">Electrical &amp; Computer Engineering</p>
+      <div class="name-row">
+          <div class="carousel" id="cover-carousel">
+            <img src="./images/cover_page.JPG" alt="Shahzad Khan" class="cover-photo" id="carousel-img">
+            <button class="carousel-btn prev" aria-label="Previous photo">&#10094;</button>
+            <button class="carousel-btn next" aria-label="Next photo">&#10095;</button>
+          </div>
+        <h1>Shahzad Khan</h1>
+      </div>
+      <p class="typing-line"><span id="typing-text"></span><span class="cursor">█</span></p>
+      <p class="summary">Hello there, welcome to my personal website</p>
+    </section>
 
-
-  <section id="about">
-      <video autoplay muted loop playsinline class="section-bg-video">
-    <source src="./images/studying.mp4" type="video/mp4">
-  </video>
-    <h2>whoami</h2>
-    <p>
-      Hello All, I am Shahzad Khan, a <strong>Electrical and Computer Engineering</strong> student at <strong>Temple University</strong>.
-      Some of my current interests include tinkering, Machine Learning, and Computer Vision. I am currently the <strong>President of
-      Temple University's IEEE Student Branch,</strong> where we host both professional and workshop events for students and my main driving factor is
-      to create a community for students to learn and grow in the field of Electrical and Computer Engineering.
-    </p>
-    <p>
-      Throughout my time at Temple I have worked on a variety of projects, but now I have started to sway to the combination
-      of hardware and software and from that I have gained an interest in DSP, GPUs and that has been reflected in my current classes.
-    </p>
-  </section>
-
-  
-
-
-<section id="resume">
-  <h2>Resume</h2>
-  <iframe src="./documents/Khan, Shahzad Resume.pdf" width="100%" height="800px" style="border:1px solid #2563eb; border-radius:8px;"></iframe>
-</section>
+    <section class="whoami" id="whoami">
+      <p class="eyebrow">whoami</p>
+      <h2>A little about me</h2>
+      <p class="whoami-text">
+I am a senior in Electrical and Computer Engineering at Temple University with a passion 
+in AI, Computer Vision, and Embedded Systems. The idea of merging software with hardware really fascinates me. I am always looking for more ways to learn and grow 
+in my field as well as out of it. Aside from my academic life, I enjoy photography and staying active any way I can, whether it be running, weightlifting, or just a simple walk. 
+A lot of my academic interests come up because of my personal hobbies. For example, after I got into photography, I went into a deep dive in Computer Vision and DSP, which 
+turns out I love and hope to involve in my future work in any way I can.
+      </p>
+    </section>
+  </main>
 
   <footer>
     <p>&copy; 2025 Shahzad Khan</p>
-     <div class="footer-social-links">
-    <a href="https://github.com/Shahzadfuze" target="_blank" class="github">GitHub</a>
-    <a href="https://www.linkedin.com/in/shahzad-khan000/" target="_blank" class="linkedin">LinkedIn</a>
-  </div>
+    <div class="footer-links">
+      <a href="https://github.com/Shahzadfuze" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/shahzad-khan000/" target="_blank">LinkedIn</a>
+    </div>
   </footer>
-
 </body>
 </html>

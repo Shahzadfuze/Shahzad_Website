@@ -3,9 +3,8 @@ const phrases = [
   "Electrical and Computer Engineering Major",
   "IEEE President @ Temple University",
   "Machine Learning Enthusiast",
-  "Dark souls 3 Lover",
+  "Dark Souls 3 Lover",
   "Fencer 🤺"
-
 ];
 
 let phraseIndex = 0;
@@ -38,53 +37,26 @@ function type() {
   setTimeout(type, isDeleting ? 40 : 70);
 }
 
-// Wait for the pop-in animation (1.2s + 0.3s delay = 1.5s) before typing starts
 document.addEventListener("DOMContentLoaded", () => {
-  setTimeout(type, 1500);
+  setTimeout(type, 800);
 });
 
+const images = [
+  './images/cover_page.JPG',
+  './images/Fencing-image.jpg',
+  './images/fire.JPEG'
+  // add as many as you want here
+];
 
+let currentIndex = 0;
+const carouselImg = document.getElementById('carousel-img');
+const prevBtn = document.querySelector('.carousel-btn.prev');
+const nextBtn = document.querySelector('.carousel-btn.next');
 
+function showImage(index) {
+  currentIndex = (index + images.length) % images.length; // wraps around
+  carouselImg.src = images[currentIndex];
+}
 
-  /* ===== Project Cards ===== */
-  const cards = document.querySelectorAll(".project-card");
-
-  cards.forEach(card => {
-
-    // CLICK
-    card.addEventListener("click", (e) => {
-      e.stopPropagation();
-
-      cards.forEach(c => {
-        if (c !== card) c.classList.remove("active");
-      });
-
-      card.classList.toggle("active");
-    });
-
-    // MAGNETIC EFFECT (only when closed)
-  card.addEventListener("mousemove", (e) => {
-  if (card.classList.contains("active")) return;
-
-  const rect = card.getBoundingClientRect();
-  const x = (e.clientX - rect.left - rect.width / 2) / rect.width;
-  const y = (e.clientY - rect.top - rect.height / 2) / rect.height;
-
-  card.style.transform =
-    `translate(${x * 10}px, ${y * 10}px) scale(1.05)`;
-});
-
-card.addEventListener("mouseleave", () => {
-  if (!card.classList.contains("active")) {
-    card.style.transform = "translate(0,0) scale(1)";
-  }
-});
-
-  });
-
-  // CLICK OUTSIDE → close all
-  document.addEventListener("click", () => {
-    cards.forEach(c => c.classList.remove("active"));
-  });
-
-
+prevBtn.addEventListener('click', () => showImage(currentIndex - 1));
+nextBtn.addEventListener('click', () => showImage(currentIndex + 1));
