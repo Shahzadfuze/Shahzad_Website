@@ -5,106 +5,94 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Shahzadfuze.dev - Projects</title>
   <link rel="stylesheet" href="./style.css">
-
+  <script src="./script.js" defer></script>
 </head>
 
-
 <body class="projects-page">
-  <nav class="sticky-nav">
-    <ul>
-      <li><a href="index.html#about">whoami</a></li>
-      <li><a href="index.html#resume">Resume</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="index.html#IEEE">IEEE</a></li>
-    </ul>
-  </nav> 
-
-  <header>
-    <h1>Projects</h1>
-    <img src="./images/zumobot.JPG" alt="Zumobot">
-    <p>Some of my recent Electrical and Computer Engineering projects</p>
-
-
-
+  <header class="top-bar">
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#whoami">whoami</a>
+      <a href="index.html#resume">Resume</a>
+      <a href="index.html#photography">Photography</a>
+      <a href="projects.html">Projects</a>
+    </nav>
   </header>
 
-  <section id="projects">
-    <h2>My Projects</h2>
+  <main class="shell">
+    <section class="intro">
+      <p class="eyebrow">Electrical &amp; Computer Engineering</p>
+      <h1>Projects</h1>
+      <img src="./images/zumobot.JPG" alt="Zumobot" class="project-hero-img">
+      <p class="summary">Some of my recent Electrical and Computer Engineering projects</p>
+    </section>
 
-    <div class="project-container">
+    <section id="projects">
+      <h2>My Projects</h2>
 
-      <div class="project-card">
-        <div class="project-title">
-          <h3>Neural Network from Scratch</h3>
-        </div>
-        
-        <div class="project-content">
-          
-          
-        <p>Impliemented a 3 layer neural network from scratch and distributed the load across 4 GPUs using CUDA</p>
-        <p> No backtracking so its just the raw computation of the forward pass and the backpropagation.</p>
-        <p>Allowed for me to understand the underlying mechanics of neural networks. As well as how to allocate jobs to multiple GPUs.</p>
-        </div>
-      </div>
-  
-      <div class = "project-card">
-        <div class="project-title">
-          <h3>Musical Light Show</h3>
-        </div>
-        <div class="project-content">
-         
-        <p>Designed and built a circuit taking a dual channel audio input ranging from 0-16kHz.</p>
-        <p>           Combinding the 
-            signal and sending them through 2 seperate low pass and high pass filters. 
-            Allowing for 2 different LEDs to light up based off the frequency components</p>
-        </div>
-      </div>
+      <div class="project-container">
 
-      <div class="project-card">
-        <div class="project-title">
-          <h3>Dual Tone Multi-Freqenecy Decoder</h3>
+        <div class="project-card">
+          <div class="project-title">
+            <h3>Neural Network from Scratch</h3>
+          </div>
+          <div class="project-content">
+            <p>Impliemented a 3 layer neural network from scratch and distributed the load across 4 GPUs using CUDA</p>
+            <p>No backtracking so its just the raw computation of the forward pass and the backpropagation.</p>
+            <p>Allowed for me to understand the underlying mechanics of neural networks. As well as how to allocate jobs to multiple GPUs.</p>
+          </div>
         </div>
-        <div class="project-content">
-         
-        <p>Implemented a dual-tone multi-frequency (DTMF) decoder using Python and multiple IIR filters.</p>
-        <p>This project was a fun way to apply digital signal processing concepts and understand how telecommunication systems work.</p>
-        <p>Using Python and multiple IIR filters to decode dual-tone multi-frequency (DTMF) signals.</p>
-        </div>
-      </div>
 
-      <div class="project-card">
-        <div class="project-title">
-          <h3>Bat Box</h3>
+        <div class="project-card">
+          <div class="project-title">
+            <h3>Musical Light Show</h3>
+          </div>
+          <div class="project-content">
+            <p>Designed and built a circuit taking a dual channel audio input ranging from 0-16kHz.</p>
+            <p>Combinding the signal and sending them through 2 seperate low pass and high pass filters. Allowing for 2 different LEDs to light up based off the frequency components</p>
+          </div>
         </div>
-        <div class="project-content">
-        
-        <p>Developed a project for High schoolers had them place sensors in a custom wooden batbox to monitor the humidity, temperature, and light levels.</p>
-        <p>The data was contained on a microcontroller then using radio frequency communication the data was sent to a base station where it was stored and visualized on a dashboard.</p>
-        </div>
-      </div>
 
-      <div class="project-card">
-        <div class="project-title">
-          <h3>Project Title</h3>
+        <div class="project-card">
+          <div class="project-title">
+            <h3>Dual Tone Multi-Freqenecy Decoder</h3>
+          </div>
+          <div class="project-content">
+            <p>Implemented a dual-tone multi-frequency (DTMF) decoder using Python and multiple IIR filters.</p>
+            <p>This project was a fun way to apply digital signal processing concepts and understand how telecommunication systems work.</p>
+            <p>Using Python and multiple IIR filters to decode dual-tone multi-frequency (DTMF) signals.</p>
+          </div>
         </div>
-        <div class="project-content">
-          <p>Project description goes here.</p>
+
+        <div class="project-card">
+          <div class="project-title">
+            <h3>Bat Box</h3>
+          </div>
+          <div class="project-content">
+            <p>Developed a project for High schoolers had them place sensors in a custom wooden batbox to monitor the humidity, temperature, and light levels.</p>
+            <p>The data was contained on a microcontroller then using radio frequency communication the data was sent to a base station where it was stored and visualized on a dashboard.</p>
+          </div>
         </div>
-      </div>
+
+        <div class="project-card">
+          <div class="project-title">
+            <h3>AI Mini-Pupper Line Follower</h3>
+          </div>
+          <div class="project-content">
+            <p>Implemented a line following algorithm to a 4 legged quadruped dog using computer vision and AI</p>
+          </div>
+        </div>
 
       </div>
-  </section>
+    </section>
+  </main>
 
   <footer>
     <p>&copy; 2025 Shahzad Khan</p>
-     <!-- Social links -->
-    <div class="footer-social-links">
-    <a href="https://github.com/Shahzadfuze" target="_blank" class="github">GitHub</a>
-    <a href="https://www.linkedin.com/in/shahzad-khan000/" target="_blank" class="linkedin">LinkedIn</a>
-  </div>
+    <div class="footer-links">
+      <a href="https://github.com/Shahzadfuze" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/shahzad-khan000/" target="_blank">LinkedIn</a>
+    </div>
   </footer>
-    <script src="script.js"></script>
 </body>
-
 </html>
-
