@@ -43,7 +43,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 const images = [
   './images/cover_page.JPG',
-  './images/Fencing-image.jpg',
+  './images/Fencing-Image.jpg',
   './images/fire.JPEG'
   // add as many as you want here
 ];
