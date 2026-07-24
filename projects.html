@@ -22,8 +22,22 @@
   <main class="shell">
     <section class="intro">
       <p class="eyebrow">Electrical &amp; Computer Engineering</p>
-      <h1>Projects</h1>
-      <img src="./images/zumobot.JPG" alt="Zumobot" class="project-hero-img">
+      
+      <div class="carousel project-carousel" id="project-carousel">
+    <img src="./images/zumobot.JPG"
+         alt="Project Image"
+         class="project-hero-img"
+         id="project-carousel-img">
+
+    <button class="carousel-btn prev" id="project-prev" aria-label="Previous project">
+        &#10094;
+    </button>
+
+    <button class="carousel-btn next" id="project-next" aria-label="Next project">
+        &#10095;
+    </button>
+</div>
+    <h1>Projects</h1>
       <p class="summary">Some of my recent Electrical and Computer Engineering projects</p>
     </section>
 
@@ -31,6 +45,19 @@
       <h2>My Projects</h2>
 
       <div class="project-container">
+
+        <div class="project-card">
+          <div class="project-title">
+            <h3>VLM Robotic Arm (ONGOING)</h3>
+          </div>
+          <div class="project-content">
+            <p> VLI (Visual Language Model) anaylsis images using computer vision and an LLM to translate it to text</p>
+            <p>The way we used it in a robotic arm is we trained a robotic arm to pick up an object using machine learning </p>
+            <p>Once the arm learned to pick up one object we use a VLM to replace the object, in theory allowing for the arm to pick 
+              up any object we give it. By generating an image of it for the arm to see and describing what it is for the arm to pick up
+            </p>
+          </div>
+        </div>
 
         <div class="project-card">
           <div class="project-title">
@@ -79,7 +106,11 @@
             <h3>AI Mini-Pupper Line Follower</h3>
           </div>
           <div class="project-content">
-            <p>Implemented a line following algorithm to a 4 legged quadruped dog using computer vision and AI</p>
+            <p>Implemented a real time line following algorithm to a 4 legged quadruped dog using ROS2.
+               Had a PID loop that would adjust the angle of the robot compared to the line and tried to keep it centered
+               Using OpenCV for the image processing keeping the image grayscaled for simplicity. 
+               Overall fun project + points because I did it in Spain
+            </p>
           </div>
         </div>
 

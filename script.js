@@ -4,7 +4,9 @@ const phrases = [
   "IEEE President @ Temple University",
   "Machine Learning Enthusiast",
   "Dark Souls 3 Lover",
-  "Fencer 🤺"
+  "Fencer 🤺",
+  "Alan L. Kirsch Student Member Award Recipent",
+  "Dr. Brian & Susan Butz Endowed Scholarship Recipent"
 ];
 
 let phraseIndex = 0;
@@ -40,23 +42,45 @@ function type() {
 document.addEventListener("DOMContentLoaded", () => {
   setTimeout(type, 800);
 });
+// Reusable Carousel Function
+function createCarousel(carouselId, imageId, images) {
+    const carousel = document.getElementById(carouselId);
+    const img = document.getElementById(imageId);
 
-const images = [
-  './images/cover_page.JPG',
-  './images/Fencing-image.jpg',
-  './images/fire.JPEG'
-  // add as many as you want here
-];
+    // Exit if this carousel doesn't exist on the page
+    if (!carousel || !img) return;
 
-let currentIndex = 0;
-const carouselImg = document.getElementById('carousel-img');
-const prevBtn = document.querySelector('.carousel-btn.prev');
-const nextBtn = document.querySelector('.carousel-btn.next');
+    let currentIndex = 0;
 
-function showImage(index) {
-  currentIndex = (index + images.length) % images.length; // wraps around
-  carouselImg.src = images[currentIndex];
+    const prevBtn = carousel.querySelector(".prev");
+    const nextBtn = carousel.querySelector(".next");
+
+    function showImage(index) {
+        currentIndex = (index + images.length) % images.length;
+        img.src = images[currentIndex];
+    }
+
+    prevBtn.addEventListener("click", () => {
+        showImage(currentIndex - 1);
+    });
+
+    nextBtn.addEventListener("click", () => {
+        showImage(currentIndex + 1);
+    });
+
+    // Show the first image
+    showImage(0);
 }
 
-prevBtn.addEventListener('click', () => showImage(currentIndex - 1));
-nextBtn.addEventListener('click', () => showImage(currentIndex + 1));
+// Home Page Carousel
+createCarousel("cover-carousel", "carousel-img", [
+    "./images/cover_page.JPG",
+    "./images/Fencing-image.jpg",
+    "./images/fire.JPEG"
+]);
+
+// Projects Carousel
+createCarousel("project-carousel", "project-carousel-img", [
+    "./images/zumobot.JPG",
+    "./images/Mini-Pupper.JPG"
+]);
