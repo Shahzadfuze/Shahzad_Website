@@ -75,12 +75,12 @@ function createCarousel(carouselId, imageId, images) {
 // Home Page Carousel
 createCarousel("cover-carousel", "carousel-img", [
     "./images/cover_page.JPG",
-    "./images/Fencing-image.jpg",
+    "./images/Fencing-Image.jpg",
     "./images/fire.JPEG"
 ]);
 
 // Projects Carousel
 createCarousel("project-carousel", "project-carousel-img", [
     "./images/zumobot.JPG",
-    "./images/Mini-Pupper.JPG"
+    "./images/Mini-Pupper.jpg"
 ]);
