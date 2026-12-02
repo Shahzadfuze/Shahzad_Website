@@ -3,123 +3,311 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shahzadfuze.dev - Projects</title>
+  <meta name="description" content="Projects by Shahzad Khan (Temple University ECE): a VLM-powered robotic arm, multi-GPU medical image analysis, a MIPS processor, computer vision, robotics and DSP.">
+  <meta name="author" content="Shahzad Khan">
+  <meta name="theme-color" content="#12100e">
+  <link rel="canonical" href="https://www.shahzadkhan.me/projects.html">
+
+  <!-- Link previews (LinkedIn, iMessage, Slack, Discord, X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shahzad Khan">
+  <meta property="og:title" content="Projects | Shahzad Khan, Temple University ECE">
+  <meta property="og:description" content="Projects by Shahzad Khan (Temple University ECE): a VLM-powered robotic arm, multi-GPU medical image analysis, a MIPS processor, computer vision, robotics and DSP.">
+  <meta property="og:url" content="https://www.shahzadkhan.me/projects.html">
+  <meta property="og:image" content="https://www.shahzadkhan.me/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Shahzad Khan, Electrical &amp; Computer Engineering, Temple University">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projects | Shahzad Khan, Temple University ECE">
+  <meta name="twitter:description" content="Projects by Shahzad Khan (Temple University ECE): a VLM-powered robotic arm, multi-GPU medical image analysis, a MIPS processor, computer vision, robotics and DSP.">
+  <meta name="twitter:image" content="https://www.shahzadkhan.me/images/og-image.jpg">
+
+  <!-- Icons -->
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="./favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <title>Projects | Shahzad Khan, Temple University ECE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css">
   <script src="./script.js" defer></script>
 </head>
 
 <body class="projects-page">
   <header class="top-bar">
+    <a class="brand" href="index.html" aria-label="Shahzad Khan, home">
+      <span class="brand-full" aria-hidden="true"><span class="brand-user">shahzad</span><span class="brand-at">@</span><span class="brand-host">fuze</span></span><span class="brand-short" aria-hidden="true">sk</span><span class="brand-path" aria-hidden="true">:~</span><span class="brand-dollar" aria-hidden="true">$</span><span class="brand-cmd" aria-hidden="true"></span><span class="brand-cursor" aria-hidden="true">&#9608;</span>
+    </a>
     <nav class="top-nav" aria-label="Main navigation">
       <a href="index.html#home">Home</a>
       <a href="index.html#whoami">whoami</a>
       <a href="index.html#resume">Resume</a>
-      <a href="index.html#photography">Photography</a>
+      <span class="nav-locked" aria-disabled="true" title="Coming soon" data-cmd="sudo cd photos">Photography<svg class="lock-icon" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></span>
       <a href="projects.html">Projects</a>
+      <a href="awards.html">Awards</a>
     </nav>
   </header>
 
-  <main class="shell">
+  <main class="shell projects-shell">
     <section class="intro">
       <p class="eyebrow">Electrical &amp; Computer Engineering</p>
-      
-      <div class="carousel project-carousel" id="project-carousel">
-    <img src="./images/zumobot.JPG"
-         alt="Project Image"
-         class="project-hero-img"
-         id="project-carousel-img">
-
-    <button class="carousel-btn prev" id="project-prev" aria-label="Previous project">
-        &#10094;
-    </button>
-
-    <button class="carousel-btn next" id="project-next" aria-label="Next project">
-        &#10095;
-    </button>
-</div>
-    <h1>Projects</h1>
-      <p class="summary">Some of my recent Electrical and Computer Engineering projects</p>
+      <h1>Projects</h1>
+      <p class="summary">
+        Things I've built across AI, robotics, hardware and signal processing, from research in the
+        lab to class projects I couldn't stop tinkering with.
+      </p>
     </section>
 
-    <section id="projects">
-      <h2>My Projects</h2>
+    <div class="carousel project-carousel" id="project-carousel" aria-roledescription="carousel" aria-label="Project photos">
+      <div class="carousel-viewport"></div>
+      <button class="carousel-btn prev" type="button" aria-label="Previous photo">&#10094;</button>
+      <button class="carousel-btn next" type="button" aria-label="Next photo">&#10095;</button>
+    </div>
+
+    <section id="projects" aria-label="Project list">
+      <div class="project-filters" role="group" aria-label="Filter projects">
+        <button type="button" class="filter-btn" data-filter="all" data-cmd="ls" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-filter="ai" data-cmd="ls ai/" aria-pressed="false">AI &amp; Vision</button>
+        <button type="button" class="filter-btn" data-filter="robotics" data-cmd="ls robotics/" aria-pressed="false">Robotics</button>
+        <button type="button" class="filter-btn" data-filter="hardware" data-cmd="ls hardware/" aria-pressed="false">Hardware</button>
+        <button type="button" class="filter-btn" data-filter="signals" data-cmd="ls signals/" aria-pressed="false">Signals &amp; GPU</button>
+      </div>
+      <p class="project-count" aria-live="polite"></p>
 
       <div class="project-container">
 
-        <div class="project-card">
-          <div class="project-title">
-            <h3>VLM Robotic Arm (ONGOING)</h3>
+        <article class="project-card" data-tags="ai robotics">
+          <div class="project-meta">
+            <span class="project-status">Ongoing</span>
+            <span class="project-when">Apr 2026 &ndash; Present</span>
           </div>
-          <div class="project-content">
-            <p> VLI (Visual Language Model) anaylsis images using computer vision and an LLM to translate it to text</p>
-            <p>The way we used it in a robotic arm is we trained a robotic arm to pick up an object using machine learning </p>
-            <p>Once the arm learned to pick up one object we use a VLM to replace the object, in theory allowing for the arm to pick 
-              up any object we give it. By generating an image of it for the arm to see and describing what it is for the arm to pick up
+          <h3>VLM Robotic Arm</h3>
+          <p class="project-context">Computer Fusion Lab &middot; Temple University</p>
+          <p>
+            Leading the physical-AI side of the Tech-Owl AI to Support Caregivers project. I built a
+            robotic arm system that pairs a vision language model with a local LLM, so it can
+            identify any object from a camera feed and pick it up without being trained on it first.
+          </p>
+          <p>
+            I also filtered the audio pipeline to isolate the user's voice from background noise,
+            making human&ndash;robot interaction responses 90% faster.
+          </p>
+          <ul class="tech-list">
+            <li>VLM</li><li>Local LLM</li><li>OpenCV</li><li>Python</li><li>Audio DSP</li>
+          </ul>
+        </article>
+
+        <article class="project-card" data-tags="ai">
+          <div class="project-meta">
+            <span class="project-status">Ongoing</span>
+            <span class="project-when">Aug 2026 &ndash; Present</span>
+          </div>
+          <h3>Computer Vision Item Verification</h3>
+          <p class="project-context">Senior Design &middot; Sponsored by Arc / ChargeItSpot</p>
+          <p>
+            Researching and building a computer vision model that counts multiple unknown objects
+            and reads QR codes on non-uniform surfaces, combining deep learning with classical CV.
+            Everything is designed around hardware, size and power limits so it runs 100% locally.
+          </p>
+          <ul class="tech-list">
+            <li>Deep Learning</li><li>Classical CV</li><li>QR Decoding</li><li>Edge Deployment</li>
+          </ul>
+        </article>
+
+        <article class="project-card" data-tags="hardware">
+          <div class="project-meta">
+            <span class="project-status">Ongoing</span>
+            <span class="project-when">Oct 2026 &ndash; Present</span>
+          </div>
+          <h3>Single-Cycle MIPS Processor</h3>
+          <p class="project-context">Advanced Processor Systems &middot; Temple University</p>
+          <p>
+            Designing a single-cycle 64-bit MIPS processor in SystemVerilog, including the ALU,
+            register file, control unit, instruction and data memory, and branch/jump logic.
+          </p>
+          <ul class="tech-list">
+            <li>SystemVerilog</li><li>Computer Architecture</li><li>Digital Logic</li>
+          </ul>
+        </article>
+
+        <article class="project-card project-card--wide" data-tags="signals ai">
+          <div class="project-card-text">
+            <div class="project-meta">
+              <span class="project-when">Fall 2025</span>
+            </div>
+            <h3>Multi-GPU Medical Image Spectral Analysis</h3>
+            <p class="project-context">ECE 4822 Final Project &middot; Engineering Computation 4 &middot; Temple University</p>
+            <p>
+              A PyTorch pipeline that cuts gigapixel breast-pathology slides (some over
+              65,536&nbsp;&times;&nbsp;49,152 pixels) into 256&times;256 windows, then blurs,
+              Fourier-transforms and histograms every one of them across four NVIDIA A40 GPUs.
+              The result is a frequency-domain fingerprint for every window in the TUH Digital
+              Pathology dataset.
             </p>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-title">
-            <h3>Neural Network from Scratch</h3>
-          </div>
-          <div class="project-content">
-            <p>Impliemented a 3 layer neural network from scratch and distributed the load across 4 GPUs using CUDA</p>
-            <p>No backtracking so its just the raw computation of the forward pass and the backpropagation.</p>
-            <p>Allowed for me to understand the underlying mechanics of neural networks. As well as how to allocate jobs to multiple GPUs.</p>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-title">
-            <h3>Musical Light Show</h3>
-          </div>
-          <div class="project-content">
-            <p>Designed and built a circuit taking a dual channel audio input ranging from 0-16kHz.</p>
-            <p>Combinding the signal and sending them through 2 seperate low pass and high pass filters. Allowing for 2 different LEDs to light up based off the frequency components</p>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-title">
-            <h3>Dual Tone Multi-Freqenecy Decoder</h3>
-          </div>
-          <div class="project-content">
-            <p>Implemented a dual-tone multi-frequency (DTMF) decoder using Python and multiple IIR filters.</p>
-            <p>This project was a fun way to apply digital signal processing concepts and understand how telecommunication systems work.</p>
-            <p>Using Python and multiple IIR filters to decode dual-tone multi-frequency (DTMF) signals.</p>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-title">
-            <h3>Bat Box</h3>
-          </div>
-          <div class="project-content">
-            <p>Developed a project for High schoolers had them place sensors in a custom wooden batbox to monitor the humidity, temperature, and light levels.</p>
-            <p>The data was contained on a microcontroller then using radio frequency communication the data was sent to a base station where it was stored and visualized on a dashboard.</p>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-title">
-            <h3>AI Mini-Pupper Line Follower</h3>
-          </div>
-          <div class="project-content">
-            <p>Implemented a real time line following algorithm to a 4 legged quadruped dog using ROS2.
-               Had a PID loop that would adjust the angle of the robot compared to the line and tried to keep it centered
-               Using OpenCV for the image processing keeping the image grayscaled for simplicity. 
-               Overall fun project + points because I did it in Spain
+            <p>
+              Windows go to the GPUs in batches of 64 per GPU, so there are 64&times; fewer
+              host-to-device transfers, and only the 16-value histograms ever come back to the CPU.
+              The biggest lesson: the math is rarely the bottleneck. Keeping every GPU fed is.
             </p>
+            <ul class="project-stats">
+              <li><strong>55.27&nbsp;s</strong> per whole-slide image</li>
+              <li><strong>2.4&times;</strong> faster than single-GPU</li>
+              <li><strong>3rd</strong> fastest in the class</li>
+            </ul>
+            <ul class="tech-list">
+              <li>PyTorch</li><li>CUDA</li><li>Multi-GPU</li><li>2D FFT</li><li>Python</li>
+            </ul>
+            <div class="project-links">
+              <a class="text-link" href="https://github.com/Shahzadfuze/GPU-Accelerated-Multi-Threaded-Pipeline"
+                 target="_blank" rel="noopener" data-cmd="git clone gpu">View on GitHub &rarr;</a>
+              <a class="text-link" href="https://github.com/Shahzadfuze/GPU-Accelerated-Multi-Threaded-Pipeline/blob/main/khan_shahzad.pdf"
+                 target="_blank" rel="noopener" data-cmd="open paper.pdf">Read the paper &rarr;</a>
+            </div>
           </div>
-        </div>
+
+          <figure class="project-figure" data-figure-tabs>
+            <div class="figure-tabs" role="tablist" aria-label="GPU pipeline figures">
+              <button type="button" role="tab" id="gpu-tab-1" aria-controls="gpu-panel-1" aria-selected="true">Pipeline</button>
+              <button type="button" role="tab" id="gpu-tab-2" aria-controls="gpu-panel-2" aria-selected="false" tabindex="-1">Results</button>
+            </div>
+            <div class="figure-panel" role="tabpanel" id="gpu-panel-1" aria-labelledby="gpu-tab-1">
+              <a href="./images/projects/gpu-pipeline-diagram.png" target="_blank" rel="noopener">
+                <img src="./images/projects/gpu-pipeline-diagram.png" loading="lazy"
+                     alt="Pipeline diagram: input image file, apply a 256x256 window, Gaussian blur, 2D FFT and loop to next window, place values in histogram, compute average and standard deviation">
+              </a>
+              <figcaption>Each slide is windowed, blurred, Fourier-transformed and histogrammed, then averaged across the dataset.</figcaption>
+            </div>
+            <div class="figure-panel" role="tabpanel" id="gpu-panel-2" aria-labelledby="gpu-tab-2" hidden>
+              <a href="./images/projects/gpu-results-output.png" target="_blank" rel="noopener">
+                <img src="./images/projects/gpu-results-output.png" loading="lazy"
+                     alt="Terminal output: 431,840 patches processed, histogram mean and standard deviation per bin, total time 862.50 seconds, 500.69 patches per second">
+              </a>
+              <figcaption>Output from the 10-image benchmark in my paper: per-bin histogram mean and standard deviation over 431,840 windows.</figcaption>
+            </div>
+          </figure>
+        </article>
+
+        <article class="project-card" data-tags="robotics ai">
+          <div class="project-meta">
+            <span class="project-when">Jun &ndash; Jul 2025</span>
+          </div>
+          <h3>Quadruped Line-Following Robot</h3>
+          <p class="project-context">Robotics Systems Using ROS &middot; Spain</p>
+          <p>
+            Programmed a four-legged Mini Pupper robot dog to follow a line in real time with ROS2.
+            An onboard camera feed is processed in OpenCV to measure how far the robot has drifted,
+            and a PID loop steers it back to center, even through curves and intersections.
+          </p>
+          <ul class="tech-list">
+            <li>ROS2</li><li>OpenCV</li><li>PID Control</li><li>Python</li>
+          </ul>
+        </article>
+
+        <article class="project-card" data-tags="ai signals">
+          <h3>Neural Network from Scratch</h3>
+          <p class="project-context">CUDA &middot; Multi-GPU</p>
+          <p>
+            Implemented a three-layer neural network from scratch and distributed the work across
+            four GPUs with CUDA: just the raw computation of the forward pass and backpropagation.
+            It taught me the underlying mechanics of neural networks and how to split jobs across
+            multiple GPUs.
+          </p>
+          <ul class="tech-list">
+            <li>CUDA</li><li>C++</li><li>Neural Networks</li><li>Multi-GPU</li>
+          </ul>
+        </article>
+
+        <article class="project-card project-card--wide" data-tags="signals">
+          <div class="project-card-text">
+            <h3>DTMF Decoder</h3>
+            <p class="project-context">Digital Signal Processing</p>
+            <p>
+              Touch-tone keys are made of two tones at once, one low and one high. I built a bank of
+              eight 4th-order Butterworth bandpass filters, one per DTMF frequency (697&ndash;1633&nbsp;Hz),
+              to pull each tone out of a 44.1&nbsp;kHz recording.
+            </p>
+            <p>
+              Each filter has a &plusmn;30&nbsp;Hz passband, narrow enough to separate the closest tones
+              (697 vs. 770&nbsp;Hz) while tolerating drift, and runs as second-order sections to stay
+              numerically stable. Next up: envelope detection and thresholding to map tone pairs to digits.
+            </p>
+            <ul class="tech-list">
+              <li>Python</li><li>SciPy</li><li>NumPy</li><li>Matplotlib</li><li>Butterworth IIR</li>
+            </ul>
+            <div class="project-links">
+              <a class="text-link" href="https://github.com/Shahzadfuze/Dial-Tone-Multi-Frequency-Decoder"
+                 target="_blank" rel="noopener" data-cmd="git clone dtmf">View on GitHub &rarr;</a>
+            </div>
+          </div>
+
+          <figure class="project-figure" data-figure-tabs>
+            <div class="figure-tabs" role="tablist" aria-label="DTMF graphs">
+              <button type="button" role="tab" id="dtmf-tab-1" aria-controls="dtmf-panel-1" aria-selected="true">Low filters</button>
+              <button type="button" role="tab" id="dtmf-tab-2" aria-controls="dtmf-panel-2" aria-selected="false" tabindex="-1">High filters</button>
+              <button type="button" role="tab" id="dtmf-tab-3" aria-controls="dtmf-panel-3" aria-selected="false" tabindex="-1">Low output</button>
+              <button type="button" role="tab" id="dtmf-tab-4" aria-controls="dtmf-panel-4" aria-selected="false" tabindex="-1">High output</button>
+            </div>
+            <div class="figure-panel" role="tabpanel" id="dtmf-panel-1" aria-labelledby="dtmf-tab-1">
+              <a href="./images/projects/dtmf-low-response.png" target="_blank" rel="noopener">
+                <img src="./images/projects/dtmf-low-response.png" loading="lazy" alt="Frequency response of the four low-group bandpass filters at 697, 770, 852 and 941 Hz">
+              </a>
+              <figcaption>The four low-group filters, each centred on its tone (697&ndash;941&nbsp;Hz).</figcaption>
+            </div>
+            <div class="figure-panel" role="tabpanel" id="dtmf-panel-2" aria-labelledby="dtmf-tab-2" hidden>
+              <a href="./images/projects/dtmf-high-response.png" target="_blank" rel="noopener">
+                <img src="./images/projects/dtmf-high-response.png" loading="lazy" alt="Frequency response of the four high-group bandpass filters at 1209, 1336, 1477 and 1633 Hz">
+              </a>
+              <figcaption>The four high-group filters (1209&ndash;1633&nbsp;Hz).</figcaption>
+            </div>
+            <div class="figure-panel" role="tabpanel" id="dtmf-panel-3" aria-labelledby="dtmf-tab-3" hidden>
+              <a href="./images/projects/dtmf-low-output.png" target="_blank" rel="noopener">
+                <img src="./images/projects/dtmf-low-output.png" loading="lazy" alt="Low-group filter outputs over time showing ten tone bursts between 3 and 9 seconds">
+              </a>
+              <figcaption>Low-group outputs: every key press lights up exactly one low tone.</figcaption>
+            </div>
+            <div class="figure-panel" role="tabpanel" id="dtmf-panel-4" aria-labelledby="dtmf-tab-4" hidden>
+              <a href="./images/projects/dtmf-high-output.png" target="_blank" rel="noopener">
+                <img src="./images/projects/dtmf-high-output.png" loading="lazy" alt="High-group filter outputs over time showing ten tone bursts between 3 and 9 seconds">
+              </a>
+              <figcaption>High-group outputs. Pair them with the low group and the recording dials 215-867-5309.</figcaption>
+            </div>
+          </figure>
+        </article>
+
+        <article class="project-card" data-tags="hardware signals">
+          <h3>Musical Light Show</h3>
+          <p class="project-context">Analog Circuit Design</p>
+          <p>
+            Designed and built a circuit that takes a dual-channel audio input (0&ndash;16&nbsp;kHz),
+            combines the signal, and splits it through separate low-pass and high-pass filters so two
+            different LEDs light up based on the song's frequency content.
+          </p>
+          <ul class="tech-list">
+            <li>Analog Filters</li><li>Circuit Design</li><li>Audio</li>
+          </ul>
+        </article>
+
+        <article class="project-card" data-tags="hardware">
+          <h3>Bat Box Sensor Network</h3>
+          <p class="project-context">STEM Outreach &middot; High School Students</p>
+          <p>
+            Developed a project where high schoolers placed sensors in a custom wooden bat box to
+            monitor humidity, temperature and light. A microcontroller collected the data and sent it
+            over RF to a base station, where it was stored and visualized on a dashboard.
+          </p>
+          <ul class="tech-list">
+            <li>Microcontrollers</li><li>RF Communication</li><li>Sensors</li><li>Dashboard</li>
+          </ul>
+        </article>
 
       </div>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2025 Shahzad Khan</p>
+    <p>&copy; 2026 Shahzad Khan</p>
     <div class="footer-links">
       <a href="https://github.com/Shahzadfuze" target="_blank">GitHub</a>
       <a href="https://www.linkedin.com/in/shahzad-khan000/" target="_blank">LinkedIn</a>

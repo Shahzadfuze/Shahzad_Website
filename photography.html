@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- LOCKED: remove these two lines (and restore the nav links) when the gallery is ready -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="refresh" content="0; url=index.html">
+  <title>Shahzadfuze.dev - Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./photography.css">
+  <script src="./script.js" defer></script>
+  <script src="./photography.js" defer></script>
+</head>
+
+<body class="photography-page">
+  <header class="top-bar">
+    <a class="brand" href="index.html" aria-label="Shahzad Khan, home">
+      <span class="brand-full" aria-hidden="true"><span class="brand-user">shahzad</span><span class="brand-at">@</span><span class="brand-host">fuze</span></span><span class="brand-short" aria-hidden="true">sk</span><span class="brand-path" aria-hidden="true">:~</span><span class="brand-dollar" aria-hidden="true">$</span><span class="brand-cmd" aria-hidden="true"></span><span class="brand-cursor" aria-hidden="true">&#9608;</span>
+    </a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#whoami">whoami</a>
+      <a href="index.html#resume">Resume</a>
+      <a href="photography.html">Photography</a>
+      <a href="projects.html">Projects</a>
+      <a href="awards.html">Awards</a>
+    </nav>
+  </header>
+
+  <main class="shell photography-shell">
+    <section class="intro">
+      <p class="eyebrow">Digital</p>
+      <h1>Photography</h1>
+      <p class="summary">
+        A collection of shots I've taken over the years — mostly on digital, I am trying to get into film photography now.
+        Photography is what first pulled me toward Computer Vision and DSP.
+      </p>
+    </section>
+
+    <!-- GALLERY
+      Drop your own images into ./images/photography/ and update the src + alt
+      for each figure below. Add or remove <figure> blocks freely — the grid
+      reflows automatically. Placeholder images are used here so you can see
+      the layout; swap them out for your own work. -->
+    <section class="gallery" id="gallery">
+
+      <figure class="gallery-item" data-caption="Golden hour, rooftop">
+        <img src="./images/IMG_2439.jpg" alt="Random Night" loading="lazy">
+      </figure>
+
+      <figure class="gallery-item" data-caption="Mountain range at dusk">
+        <img src="https://picsum.photos/id/1018/900/700" alt="Mountain range at dusk" loading="lazy">
+      </figure>
+
+      <figure class="gallery-item" data-caption="Portrait, 35mm film">
+        <img src="https://picsum.photos/id/1027/800/1100" alt="Portrait, 35mm film" loading="lazy">
+      </figure>
+
+      <figure class="gallery-item" data-caption="City street at night">
+        <img src="https://picsum.photos/id/1031/900/650" alt="City street at night" loading="lazy">
+      </figure>
+
+      <figure class="gallery-item" data-caption="Forest path">
+        <img src="https://picsum.photos/id/1043/800/1050" alt="Forest path" loading="lazy">
+      </figure>
+
+      <figure class="gallery-item" data-caption="Coastline, overcast">
+        <img src="https://picsum.photos/id/1044/900/700" alt="Coastline, overcast" loading="lazy">
+      </figure>
+
+      <figure class="gallery-item" data-caption="Old architecture, detail">
+        <img src="https://picsum.photos/id/1048/800/1000" alt="Old architecture, detail" loading="lazy">
+      </figure>
+
+      <figure class="gallery-item" data-caption="Winter field">
+        <img src="https://picsum.photos/id/1053/900/650" alt="Winter field" loading="lazy">
+      </figure>
+
+      <figure class="gallery-item" data-caption="Street portrait">
+        <img src="https://picsum.photos/id/1062/800/1100" alt="Street portrait" loading="lazy">
+      </figure>
+
+      <figure class="gallery-item" data-caption="Bridge, long exposure">
+        <img src="https://picsum.photos/id/1074/900/700" alt="Bridge, long exposure" loading="lazy">
+      </figure>
+
+      <figure class="gallery-item" data-caption="Desert road">
+        <img src="https://picsum.photos/id/1080/800/1050" alt="Desert road" loading="lazy">
+      </figure>
+
+      <figure class="gallery-item" data-caption="Quiet interior">
+        <img src="https://picsum.photos/id/1082/900/650" alt="Quiet interior" loading="lazy">
+      </figure>
+
+    </section>
+  </main>
+
+  <!-- Lightbox overlay -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photo">&#10094;</button>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photo">&#10095;</button>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Shahzad Khan</p>
+    <div class="footer-links">
+      <a href="https://github.com/Shahzadfuze" target="_blank">GitHub</a>
+      <a href="https://www.linkedin.com/in/shahzad-khan000/" target="_blank">LinkedIn</a>
+    </div>
+  </footer>
+</body>
+</html>

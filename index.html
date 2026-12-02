@@ -3,18 +3,93 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shahzad Khan</title>
+  <meta name="description" content="Shahzad Khan is an Electrical &amp; Computer Engineering student at Temple University and President of Temple IEEE, working on AI, computer vision, robotics and embedded systems.">
+  <meta name="author" content="Shahzad Khan">
+  <meta name="theme-color" content="#12100e">
+  <link rel="canonical" href="https://www.shahzadkhan.me/">
+
+  <!-- Link previews (LinkedIn, iMessage, Slack, Discord, X) -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Shahzad Khan">
+  <meta property="og:title" content="Shahzad Khan | Electrical &amp; Computer Engineering at Temple University">
+  <meta property="og:description" content="Shahzad Khan is an Electrical &amp; Computer Engineering student at Temple University and President of Temple IEEE, working on AI, computer vision, robotics and embedded systems.">
+  <meta property="og:url" content="https://www.shahzadkhan.me/">
+  <meta property="og:image" content="https://www.shahzadkhan.me/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Shahzad Khan, Electrical &amp; Computer Engineering, Temple University">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shahzad Khan | Electrical &amp; Computer Engineering at Temple University">
+  <meta name="twitter:description" content="Shahzad Khan is an Electrical &amp; Computer Engineering student at Temple University and President of Temple IEEE, working on AI, computer vision, robotics and embedded systems.">
+  <meta name="twitter:image" content="https://www.shahzadkhan.me/images/og-image.jpg">
+
+  <!-- Icons -->
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="./favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+
+  <!-- Tells Google who this site is about -->
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Shahzad Khan",
+    "url": "https://www.shahzadkhan.me/",
+    "image": "https://www.shahzadkhan.me/images/web/Headshot.jpg",
+    "jobTitle": "Electrical & Computer Engineering Student",
+    "description": "Shahzad Khan is an Electrical & Computer Engineering student at Temple University and President of Temple IEEE, working on AI, computer vision, robotics and embedded systems.",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Temple University",
+      "url": "https://www.temple.edu"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Temple University",
+      "url": "https://www.temple.edu"
+    },
+    "memberOf": {
+      "@type": "Organization",
+      "name": "IEEE Student Branch at Temple University"
+    },
+    "knowsAbout": [
+      "Artificial Intelligence",
+      "Computer Vision",
+      "Embedded Systems",
+      "Robotics",
+      "Digital Signal Processing",
+      "GPU Computing"
+    ],
+    "award": [
+      "Dr. Brian & Susan Butz Endowed Scholarship (2026)",
+      "IEEE Philadelphia Section Alan L. Kirsch Outstanding Student Member Award (2026)",
+      "3rd Place, IEEE Region 1 & 2 SAC Sumobot Competition (2023)"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/shahzad-khan000/",
+      "https://github.com/Shahzadfuze"
+    ]
+  }
+  </script>
+  <title>Shahzad Khan | Electrical &amp; Computer Engineering at Temple University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css">
   <script src="./script.js" defer></script>
 </head>
 <body>
   <header class="top-bar">
+    <a class="brand" href="index.html" aria-label="Shahzad Khan, home">
+      <span class="brand-full" aria-hidden="true"><span class="brand-user">shahzad</span><span class="brand-at">@</span><span class="brand-host">fuze</span></span><span class="brand-short" aria-hidden="true">sk</span><span class="brand-path" aria-hidden="true">:~</span><span class="brand-dollar" aria-hidden="true">$</span><span class="brand-cmd" aria-hidden="true"></span><span class="brand-cursor" aria-hidden="true">&#9608;</span>
+    </a>
     <nav class="top-nav" aria-label="Main navigation">
       <a href="#home">Home</a>
       <a href="#whoami">whoami</a>
       <a href="#resume">Resume</a>
-      <a href="#photography">Photography</a>
+      <span class="nav-locked" aria-disabled="true" title="Coming soon" data-cmd="sudo cd photos">Photography<svg class="lock-icon" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none"/></svg></span>
       <a href="projects.html">Projects</a>
+      <a href="awards.html">Awards</a>
     </nav>
   </header>
 
@@ -22,10 +97,10 @@
     <section class="intro">
       <p class="eyebrow">Electrical &amp; Computer Engineering</p>
       <div class="name-row">
-          <div class="carousel" id="cover-carousel">
-            <img src="./images/cover_page.JPG" alt="Shahzad Khan" class="cover-photo" id="carousel-img">
-            <button class="carousel-btn prev" aria-label="Previous photo">&#10094;</button>
-            <button class="carousel-btn next" aria-label="Next photo">&#10095;</button>
+          <div class="carousel" id="cover-carousel" aria-roledescription="carousel" aria-label="Photos of Shahzad">
+            <div class="carousel-viewport"></div>
+            <button class="carousel-btn prev" type="button" aria-label="Previous photo">&#10094;</button>
+            <button class="carousel-btn next" type="button" aria-label="Next photo">&#10095;</button>
           </div>
         <h1>Shahzad Khan</h1>
       </div>
@@ -43,10 +118,20 @@ in my field as well as out of it. Aside from my academic life, I enjoy photograp
 Please feel free to look around or contact me if you have any questions or want to collaborate on a project.
       </p>
     </section>
+
+    <section class="resume" id="resume">
+      <p class="eyebrow">Resume</p>
+      <h2>Experience &amp; education</h2>
+      <p>A one-page summary of my coursework, projects, leadership, and work experience.</p>
+      <div class="btn-row">
+        <a class="btn" data-cmd="cat resume.pdf" href="./documents/Khan,%20Shahzad%20Resume.pdf" target="_blank" rel="noopener">View resume</a>
+        <a class="btn" data-cmd="wget resume.pdf" href="./documents/Khan,%20Shahzad%20Resume.pdf" download>Download PDF</a>
+      </div>
+    </section>
   </main>
 
   <footer>
-    <p>&copy; 2025 Shahzad Khan</p>
+    <p>&copy; 2026 Shahzad Khan</p>
     <div class="footer-links">
       <a href="https://github.com/Shahzadfuze" target="_blank">GitHub</a>
       <a href="https://www.linkedin.com/in/shahzad-khan000/" target="_blank">LinkedIn</a>
