@@ -116,24 +116,24 @@
 
           <figure class="project-figure" data-figure-tabs>
             <div class="figure-tabs" role="tablist" aria-label="Neural decoding figures">
-              <button type="button" role="tab" id="neuron-tab-1" aria-controls="neuron-panel-1" aria-selected="true">Results</button>
-              <button type="button" role="tab" id="neuron-tab-2" aria-controls="neuron-panel-2" aria-selected="false" tabindex="-1">Predictions</button>
+              <button type="button" role="tab" id="neuron-tab-1" aria-controls="neuron-panel-1" aria-selected="true">Predictions</button>
+              <button type="button" role="tab" id="neuron-tab-2" aria-controls="neuron-panel-2" aria-selected="false" tabindex="-1">Results</button>
               <button type="button" role="tab" id="neuron-tab-3" aria-controls="neuron-panel-3" aria-selected="false" tabindex="-1">Spikes</button>
               <button type="button" role="tab" id="neuron-tab-4" aria-controls="neuron-panel-4" aria-selected="false" tabindex="-1">Kalman gain</button>
             </div>
             <div class="figure-panel" role="tabpanel" id="neuron-panel-1" aria-labelledby="neuron-tab-1">
-              <a href="./images/projects/neuron-decoder-comparison.png" target="_blank" rel="noopener">
-                <img src="./images/projects/neuron-decoder-comparison.png" loading="lazy"
-                     alt="Bar chart of test r-squared for regression, Wiener and Kalman decoders on posx, posy, velx and vely, next to the reference values. Kalman reaches about 0.67 and 0.73 on position.">
-              </a>
-              <figcaption>Test r&sup2; for each decoder. Hatched bars are the published reference values.</figcaption>
-            </div>
-            <div class="figure-panel" role="tabpanel" id="neuron-panel-2" aria-labelledby="neuron-tab-2" hidden>
               <a href="./images/projects/neuron-predicted-vs-true.png" target="_blank" rel="noopener">
                 <img src="./images/projects/neuron-predicted-vs-true.png" loading="lazy"
                      alt="Four stacked plots of true cursor position and velocity against regression, Wiener and Kalman predictions over 15 seconds">
               </a>
               <figcaption>15&nbsp;s of test data. Regression (blue) is jittery, Wiener (green) is smoother, and Kalman (orange) tracks position best.</figcaption>
+            </div>
+            <div class="figure-panel" role="tabpanel" id="neuron-panel-2" aria-labelledby="neuron-tab-2" hidden>
+              <a href="./images/projects/neuron-decoder-comparison.png" target="_blank" rel="noopener">
+                <img src="./images/projects/neuron-decoder-comparison.png" loading="lazy"
+                     alt="Bar chart of test r-squared for regression, Wiener and Kalman decoders on posx, posy, velx and vely, next to the reference values. Kalman reaches about 0.67 and 0.73 on position.">
+              </a>
+              <figcaption>Test r&sup2; for each decoder. Hatched bars are the published reference values.</figcaption>
             </div>
             <div class="figure-panel" role="tabpanel" id="neuron-panel-3" aria-labelledby="neuron-tab-3" hidden>
               <a href="./images/projects/neuron-raster-and-cursor.png" target="_blank" rel="noopener">
