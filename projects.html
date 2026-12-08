@@ -78,6 +78,80 @@
 
       <div class="project-container">
 
+        <article class="project-card project-card--wide" data-tags="ai signals">
+          <div class="project-card-text">
+            <div class="project-meta">
+              <span class="project-when">Fall 2026</span>
+            </div>
+            <h3>Decoding Movement from Monkey Neurons</h3>
+            <p class="project-context">Graduate Probability Final Project &middot; Temple University</p>
+            <p>
+              About 300 neurons were recorded from a monkey's motor cortex while it moved a cursor.
+              I binned their spikes into 16&nbsp;ms windows and built three decoders to predict the
+              cursor's position and velocity: linear regression, a Wiener filter over the last
+              160&nbsp;ms, and a Kalman filter. My results match the published reference numbers
+              from Makin et al. (2018).
+            </p>
+            <p>
+              The Kalman filter wins on position because neurons mostly encode <em>velocity</em>, and
+              its physics model integrates velocity into position. A synthetic test with
+              velocity-only neurons proved it, one of ten stress tests checking for leaks,
+              overfitting and drift.
+            </p>
+            <ul class="project-stats">
+              <li><strong>0.73</strong> position r&sup2; (Kalman)</li>
+              <li><strong>7&times;</strong> better than regression</li>
+              <li><strong>315</strong> neurons decoded</li>
+            </ul>
+            <ul class="tech-list">
+              <li>Python</li><li>NumPy</li><li>scikit-learn</li><li>Kalman Filter</li><li>Wiener Filter</li><li>Neural Decoding</li>
+            </ul>
+            <div class="project-links">
+              <a class="text-link" href="https://github.com/Shahzadfuze/Monkey_Neuron_Prediction_Model"
+                 target="_blank" rel="noopener" data-cmd="git clone neurons">View on GitHub &rarr;</a>
+              <a class="text-link" href="https://github.com/Shahzadfuze/Monkey_Neuron_Prediction_Model/blob/main/docs/WRITEUP.md"
+                 target="_blank" rel="noopener" data-cmd="cat WRITEUP.md">Read the writeup &rarr;</a>
+            </div>
+          </div>
+
+          <figure class="project-figure" data-figure-tabs>
+            <div class="figure-tabs" role="tablist" aria-label="Neural decoding figures">
+              <button type="button" role="tab" id="neuron-tab-1" aria-controls="neuron-panel-1" aria-selected="true">Results</button>
+              <button type="button" role="tab" id="neuron-tab-2" aria-controls="neuron-panel-2" aria-selected="false" tabindex="-1">Predictions</button>
+              <button type="button" role="tab" id="neuron-tab-3" aria-controls="neuron-panel-3" aria-selected="false" tabindex="-1">Spikes</button>
+              <button type="button" role="tab" id="neuron-tab-4" aria-controls="neuron-panel-4" aria-selected="false" tabindex="-1">Kalman gain</button>
+            </div>
+            <div class="figure-panel" role="tabpanel" id="neuron-panel-1" aria-labelledby="neuron-tab-1">
+              <a href="./images/projects/neuron-decoder-comparison.png" target="_blank" rel="noopener">
+                <img src="./images/projects/neuron-decoder-comparison.png" loading="lazy"
+                     alt="Bar chart of test r-squared for regression, Wiener and Kalman decoders on posx, posy, velx and vely, next to the reference values. Kalman reaches about 0.67 and 0.73 on position.">
+              </a>
+              <figcaption>Test r&sup2; for each decoder. Hatched bars are the published reference values.</figcaption>
+            </div>
+            <div class="figure-panel" role="tabpanel" id="neuron-panel-2" aria-labelledby="neuron-tab-2" hidden>
+              <a href="./images/projects/neuron-predicted-vs-true.png" target="_blank" rel="noopener">
+                <img src="./images/projects/neuron-predicted-vs-true.png" loading="lazy"
+                     alt="Four stacked plots of true cursor position and velocity against regression, Wiener and Kalman predictions over 15 seconds">
+              </a>
+              <figcaption>15&nbsp;s of test data. Regression (blue) is jittery, Wiener (green) is smoother, and Kalman (orange) tracks position best.</figcaption>
+            </div>
+            <div class="figure-panel" role="tabpanel" id="neuron-panel-3" aria-labelledby="neuron-tab-3" hidden>
+              <a href="./images/projects/neuron-raster-and-cursor.png" target="_blank" rel="noopener">
+                <img src="./images/projects/neuron-raster-and-cursor.png" loading="lazy"
+                     alt="Spike raster of 315 neurons over ten seconds above a plot of cursor position">
+              </a>
+              <figcaption>Ten seconds of binned spikes from all 315 neurons (top) and the cursor position (bottom).</figcaption>
+            </div>
+            <div class="figure-panel" role="tabpanel" id="neuron-panel-4" aria-labelledby="neuron-tab-4" hidden>
+              <a href="./images/projects/neuron-kalman-gain.png" target="_blank" rel="noopener">
+                <img src="./images/projects/neuron-kalman-gain.png" loading="lazy"
+                     alt="Line plot of the Kalman gain norm over the first 300 test bins, settling to a steady value">
+              </a>
+              <figcaption>The Kalman gain settles to a steady value in under a second of test data.</figcaption>
+            </div>
+          </figure>
+        </article>
+
         <article class="project-card" data-tags="ai robotics">
           <div class="project-meta">
             <span class="project-status">Ongoing</span>
